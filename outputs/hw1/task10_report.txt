@@ -1,0 +1,21 @@
+=== Real-time Video Pipeline Report ===
+
+Video source: data/test.mp4
+Device: cpu
+Duration: 12.09 s
+
+Configuration:
+  Clip length: 16
+  Frame queue size: 32
+  Clip queue size: 4
+
+Performance Metrics:
+  avg_latency: 295.59 ms
+  p95_latency: 321.37 ms
+  p99_latency: 335.34 ms
+  jitter: 13.81 ms
+  min_latency: 280.33 ms
+  max_latency: 336.90 ms
+
+  Throughput: 8.27 clips/s
+  Total clips: 100

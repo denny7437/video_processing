@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv_video/
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (большие видео файлы не загружаем)
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Output files - ЗАГРУЖАЕМ в Git для демонстрации результатов
+# outputs/ теперь в Git!
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs - все логи теперь в Git для демонстрации
+# Ничего не игнорируется из logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Frontend
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/.data/
+frontend/dist/
+frontend/.nitro/
+frontend/.cache/
+frontend/package-lock.json
+
